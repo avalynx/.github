@@ -5,7 +5,7 @@
 
 # Avalynx JS Libraries
 
-This repository provides several useful Vanilla JS libraries based on **Bootstrap 5.3**. All libraries are licensed under the **MIT License** and offer simple, flexible solutions for web applications without external framework dependencies.
+This repository provides several useful Vanilla JS libraries, most of them based on **Bootstrap 5.3**. All libraries are licensed under the **MIT License** and offer simple, flexible solutions for web applications without external framework dependencies.
 
 ## AvalynxAlert
 
@@ -23,7 +23,25 @@ AvalynxAlert is a lightweight, dependency-free alert system designed for web app
 
 **Status:** [available](https://github.com/avalynx/avalynx-alert)
 
-**Demo**: [open](https://avalynx-alert.jbs-newmedia.de/examples/index.html)
+**Demo:** [open](https://avalynx-alert.jbs-newmedia.de/examples/index.html)
+
+## AvalynxAnimate
+
+[![npm version](https://jbs-newmedia.de/badge/npm/avalynx-animate/version.svg)](https://www.npmjs.com/package/avalynx-animate)
+[![npm downloads](https://jbs-newmedia.de/badge/npm/avalynx-animate/download.svg)](https://www.npmjs.com/package/avalynx-animate)
+[![Composer version](https://jbs-newmedia.de/badge/composer/avalynx/avalynx-animate/version.svg)](https://packagist.org/packages/avalynx/avalynx-animate)
+[![Composer downloads](https://jbs-newmedia.de/badge/composer/avalynx/avalynx-animate/download.svg)](https://packagist.org/packages/avalynx/avalynx-animate)
+[![jsDelivr](https://jbs-newmedia.de/badge/jsdelivr/avalynx-animate/hits.svg)](https://www.jsdelivr.com/package/npm/avalynx-animate)
+[![License](https://jbs-newmedia.de/badge/npm/avalynx-animate/license.svg)](LICENSE)
+[![Tests](https://jbs-newmedia.de/badge/github/avalynx/avalynx-animate/tests.svg)](https://github.com/avalynx/avalynx-animate/actions/workflows/tests.yml)
+[![codecov](https://jbs-newmedia.de/badge/codecov/avalynx/avalynx-animate/coverage.svg)](https://codecov.io/gh/avalynx/avalynx-animate)
+[![GitHub stars](https://jbs-newmedia.de/badge/github/avalynx/avalynx-animate/stars.svg)](https://github.com/avalynx/avalynx-animate)
+
+AvalynxAnimate is a modern, lightweight, and easy-to-use animation library built with vanilla JavaScript — without any framework dependencies. Use scroll-position triggers for precise layout-based timing or visibility-observer triggers for animations that start when elements enter the viewport.
+
+**Status:** [available](https://github.com/avalynx/avalynx-animate)
+
+**Demo:** [open](https://avalynx-animate.jbs-newmedia.de/examples/index.html)
 
 ## AvalynxAutocomplete
 
@@ -169,6 +187,24 @@ AvalynxRef is an implementation of a reference (Ref) system, similar to Refs in 
 
 **Demo:** [open](https://avalynx-ref.jbs-newmedia.de/examples/index.html)
 
+## AvalynxScrollToTop
+
+[![npm version](https://jbs-newmedia.de/badge/npm/avalynx-scrolltotop/version.svg)](https://www.npmjs.com/package/avalynx-scrolltotop)
+[![npm downloads](https://jbs-newmedia.de/badge/npm/avalynx-scrolltotop/download.svg)](https://www.npmjs.com/package/avalynx-scrolltotop)
+[![Composer version](https://jbs-newmedia.de/badge/composer/avalynx/avalynx-scrolltotop/version.svg)](https://packagist.org/packages/avalynx/avalynx-scrolltotop)
+[![Composer downloads](https://jbs-newmedia.de/badge/composer/avalynx/avalynx-scrolltotop/download.svg)](https://packagist.org/packages/avalynx/avalynx-scrolltotop)
+[![jsDelivr](https://jbs-newmedia.de/badge/jsdelivr/avalynx-scrolltotop/hits.svg)](https://www.jsdelivr.com/package/npm/avalynx-scrolltotop)
+[![License](https://jbs-newmedia.de/badge/npm/avalynx-scrolltotop/license.svg)](LICENSE)
+[![Tests](https://jbs-newmedia.de/badge/github/avalynx/avalynx-scrolltotop/tests.svg)](https://github.com/avalynx/avalynx-scrolltotop/actions/workflows/tests.yml)
+[![codecov](https://jbs-newmedia.de/badge/codecov/avalynx/avalynx-scrolltotop/coverage.svg)](https://codecov.io/gh/avalynx/avalynx-scrolltotop)
+[![GitHub stars](https://jbs-newmedia.de/badge/github/avalynx/avalynx-scrolltotop/stars.svg)](https://github.com/avalynx/avalynx-scrolltotop)
+
+AvalynxScrollToTop is a simple, lightweight, and customizable scroll-to-top button component. Based on Bootstrap >=5.3 without any framework dependencies.
+
+**Status:** [available](https://github.com/avalynx/avalynx-scrolltotop)
+
+**Demo:** [open](https://avalynx-scrolltotop.jbs-newmedia.de/examples/index.html)
+
 ## AvalynxSelect
 
 [![npm version](https://jbs-newmedia.de/badge/npm/avalynx-select/version.svg)](https://www.npmjs.com/package/avalynx-select)
@@ -186,19 +222,6 @@ AvalynxSelect is a lightweight, customizable select dropdown component for web a
 **Status:** [available](https://github.com/avalynx/avalynx-select)
 
 **Demo:** [open](https://avalynx-select.jbs-newmedia.de/examples/index.html)
-
-## AvalynxSimpleAdmin
-
-AvalynxSimpleAdmin is a simple admin interface based on Bootstrap >=5.3.
-
-**Status:** [available](https://github.com/avalynx/avalynx-simpleadmin)
-
-**Demo:** in progress
-
-[![GitHub stars](https://jbs-newmedia.de/badge/github/avalynx/avalynx-simpleadmin/stars.svg)](https://github.com/avalynx/avalynx-simpleadmin)
-[![Composer version](https://jbs-newmedia.de/badge/composer/avalynx/avalynx-simpleadmin/version.svg)](https://packagist.org/packages/avalynx/avalynx-simpleadmin)
-[![Composer downloads](https://jbs-newmedia.de/badge/composer/avalynx/avalynx-simpleadmin/download.svg)](https://packagist.org/packages/avalynx/avalynx-simpleadmin)
-[![jsDelivr](https://jbs-newmedia.de/badge/jsdelivr/avalynx-simpleadmin/hits.svg)](https://www.jsdelivr.com/package/npm/avalynx-simpleadmin)
 
 ## AvalynxTable
 
@@ -218,10 +241,28 @@ AvalynxTable is a lightweight, dependency-free table system designed for respons
 
 **Demo:** [open](https://avalynx-table.jbs-newmedia.de/examples/index.html)
 
+## AvalynxToast
+
+[![npm version](https://jbs-newmedia.de/badge/npm/avalynx-toast/version.svg)](https://www.npmjs.com/package/avalynx-toast)
+[![npm downloads](https://jbs-newmedia.de/badge/npm/avalynx-toast/download.svg)](https://www.npmjs.com/package/avalynx-toast)
+[![Composer version](https://jbs-newmedia.de/badge/composer/avalynx/avalynx-toast/version.svg)](https://packagist.org/packages/avalynx/avalynx-toast)
+[![Composer downloads](https://jbs-newmedia.de/badge/composer/avalynx/avalynx-toast/download.svg)](https://packagist.org/packages/avalynx/avalynx-toast)
+[![jsDelivr](https://jbs-newmedia.de/badge/jsdelivr/avalynx-toast/hits.svg)](https://www.jsdelivr.com/package/npm/avalynx-toast)
+[![License](https://jbs-newmedia.de/badge/npm/avalynx-toast/license.svg)](LICENSE)
+[![Tests](https://jbs-newmedia.de/badge/github/avalynx/avalynx-toast/tests.svg)](https://github.com/avalynx/avalynx-toast/actions/workflows/tests.yml)
+[![codecov](https://jbs-newmedia.de/badge/codecov/avalynx/avalynx-toast/coverage.svg)](https://codecov.io/gh/avalynx/avalynx-toast)
+[![GitHub stars](https://jbs-newmedia.de/badge/github/avalynx/avalynx-toast/stars.svg)](https://github.com/avalynx/avalynx-toast)
+
+AvalynxToast is a lightweight, dependency-free toast notification system designed for web applications. It leverages Bootstrap (version 5.3 or higher) to provide a seamless integration with your project, offering a range of customizable toasts that can be positioned anywhere on the screen.
+
+**Status:** [available](https://github.com/avalynx/avalynx-toast)
+
+**Demo:** [open](https://avalynx-toast.jbs-newmedia.de/examples/index.html)
+
 
 ## Usage
 
-All libraries are easy to integrate into existing projects and rely solely on Bootstrap >=5.3. For implementation details and examples, please refer to the individual library repositories.
+All libraries are easy to integrate into existing projects; apart from AvalynxAnimate they rely solely on Bootstrap >=5.3. For implementation details and examples, please refer to the individual library repositories.
 
 ## License
 
